@@ -2,8 +2,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/logo-mark-light.svg">
-    <img src="./docs/assets/logo-mark-dark.svg" alt="my code my kill logo" width="200">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-mark-light.svg">
+    <img src="./assets/logo-mark-dark.svg" alt="my code my kill logo" width="200">
   </picture>
 </p>
 
@@ -13,7 +13,7 @@
 
 ---
 
-![My Code, My Kill Screenshot](./docs/assets/screenshot.png)
+![My Code, My Kill Screenshot](./assets/screenshot.png)
 
 ---
 
