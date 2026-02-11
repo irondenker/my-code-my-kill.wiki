@@ -7,9 +7,9 @@
   </picture>
 </p>
 
-<h3 align="center">
+<p align="center">
    "쌓아올리고, 무너뜨리다."
-</h3>
+</p>
 
 ---
 
